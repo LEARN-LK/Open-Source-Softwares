@@ -28,7 +28,7 @@ WordPress is a popular open-source content management system (CMS) used to build
 **Guide:**
 - [koha](https://github.com/LEARN-LK/Open-Source-Softwares/blob/main/koha.md)  -->
 
-### **4. OpenShot Video Editor**  
+### **3. OpenShot Video Editor**  
 **Description:**
 OpenShot Video Editor is like your friendly, free video-editing buddy! It’s an open-source program that works on Linux, Mac, Windows, and ChromeOS, perfect for beginners or pros. Started in 2008 by Jonathan Thomas, it’s got a drag-and-drop vibe, supports tons of video/audio formats, and leaves no watermarks. Whether you’re editing a YouTube vlog or a family video, OpenShot makes it easy .
 
@@ -36,7 +36,7 @@ OpenShot Video Editor is like your friendly, free video-editing buddy! It’s an
 - [OpenShot](https://github.com/LEARN-LK/Openshot/blob/main/README.md)
   
 
-### **5. Virtual Classroom (VCR)**
+### **4. Virtual Classroom (VCR)**
 **Description:**
 Virtual Classroom (VCR) is a term for online environments used for live teaching and interaction. Many platforms, like BigBlueButton or Zoom, provide VCR functionalities, such as live video, screen sharing, and collaborative tools.
 
@@ -53,7 +53,7 @@ CapCut is a free, user-friendly video editing app developed by ByteDance (the cr
 - [CapCut](https://github.com/LEARN-LK/Open-Source-Softwares/blob/main/CapCut.md)
 -->
 
-### **6. DSpace**
+### **5. DSpace**
 **Description:**
 DSpace is an open-source repository software platform used by institutions to store, manage, and share digital content like research papers, theses, dissertations, images, and videos. It is widely used in universities, research centers, and libraries for long-term preservation and easy access to digital assets.
 
@@ -63,7 +63,7 @@ DSpace is an open-source repository software platform used by institutions to st
 
 ---
 
-### **7. Indico**
+### **6. Indico**
 **Description:**
 **Indico** is an open-source event and conference management platform developed by [CERN](https://cern.ch). It is designed to help academic, research, and educational institutions manage:
 
@@ -78,7 +78,7 @@ Indico handles everything from **event creation** and **abstract submission** to
 **Guide**
 - [Indico](https://github.com/LEARN-LK/Indico/blob/main/README.md)
 
-### **8 . Itube**
+### **7 . Itube**
 **Description:**
 **Itube**  Modern, fully featured open source video and media CMS A Content Management System (CMS) for digital media with
  - Multiple media classification options
